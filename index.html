@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <title>発表順くじ引き</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="app-header">
+      <h1>発表順くじ引き</h1>
+      <p>参加者名を入力して、ランダムに発表順を決めます。</p>
+    </header>
+
+    <main>
+      <section class="input-section">
+        <label for="names" class="label">
+          参加者リスト（1行に1人ずつ）
+        </label>
+        <textarea
+          id="names"
+          class="names-input"
+          placeholder="山田太郎
+田中花子
+佐藤次郎"
+        ></textarea>
+
+        <div class="options">
+          <label class="checkbox-label">
+            <input type="checkbox" id="unique-names" />
+            同じ名前がある場合は1つにまとめる
+          </label>
+        </div>
+
+        <div class="buttons">
+          <button id="draw-button" class="primary-button">
+            発表順を決める
+          </button>
+          <button id="reset-button" class="secondary-button">
+            リセット
+          </button>
+        </div>
+      </section>
+
+      <section class="result-section">
+        <h2>結果</h2>
+        <p id="message" class="message">まだくじは引かれていません。</p>
+        <ol id="result-list" class="result-list"></ol>
+        <p id="timestamp" class="timestamp"></p>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <p>© 2025 発表順くじ引きツール</p>
+    </footer>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
